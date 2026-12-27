@@ -32,7 +32,7 @@ function renderMessages() {
 function escapeHtml(value) { const div = document.createElement('div'); div.textContent = value; return div.innerHTML; }
 
 $('#chatForm').addEventListener('submit', async event => {
-  event.preventEvent();
+  event.preventDefault();
   const input = $('#chatInput');
   const text = input.value.trim();
   if (!text) return;
